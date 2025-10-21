@@ -1,3 +1,5 @@
+![Status: Stable](https://img.shields.io/badge/status-Stable-brightgreen)
+
 # Hub de Liens - Template Personnalisable
 
 Un template simple, élégant et 100% personnalisable pour créer votre propre page de liens ("link-in-bio"). Idéal pour regrouper tous vos profils sociaux et projets en un seul endroit. Le tout dans un unique fichier `index.html`, sans aucune dépendance complexe.
